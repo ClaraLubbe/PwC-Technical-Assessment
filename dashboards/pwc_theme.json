@@ -1,0 +1,64 @@
+{
+  "name": "PwC Brand",
+  "dataColors": [
+    "#D04A02",
+    "#EB8C00",
+    "#FFB600",
+    "#E0301E",
+    "#DB536A",
+    "#DC6900",
+    "#A32020",
+    "#602320",
+    "#7D7D7D",
+    "#464646"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2D2D2D",
+  "tableAccent": "#D04A02",
+  "good": "#4D8000",
+  "neutral": "#FFB600",
+  "bad": "#E0301E",
+  "maximum": "#D04A02",
+  "center": "#FFB600",
+  "minimum": "#FDE7D6",
+  "null": "#DEDEDE",
+  "textClasses": {
+    "title": {
+      "color": "#2D2D2D",
+      "fontFace": "Segoe UI Semibold"
+    },
+    "label": {
+      "color": "#2D2D2D",
+      "fontFace": "Segoe UI"
+    },
+    "callout": {
+      "color": "#D04A02",
+      "fontFace": "Segoe UI"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#2D2D2D" } },
+            "fontSize": 13,
+            "fontFamily": "Segoe UI Semibold",
+            "alignment": "left"
+          }
+        ],
+        "background": [
+          { "show": true, "color": { "solid": { "color": "#FFFFFF" } } }
+        ],
+        "border": [
+          { "show": true, "color": { "solid": { "color": "#DEDEDE" } } }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [ { "color": { "solid": { "color": "#D04A02" } } } ]
+      }
+    }
+  }
+}
